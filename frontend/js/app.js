@@ -118,7 +118,17 @@ function initLogin() {
           password: passwordInput.value,
         }),
       });
-      const result = await response.json();
+      const responseText = await response.text();
+      let result;
+      try {
+        result = JSON.parse(responseText);
+      } catch {
+        throw new Error(
+          response.ok
+            ? "The server returned an invalid login response."
+            : "The server could not process login. Please try again.",
+        );
+      }
       if (!response.ok || !result.authenticated) {
         throw new Error(result.detail || result.error || "Invalid credentials");
       }

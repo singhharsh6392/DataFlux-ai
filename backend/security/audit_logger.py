@@ -4,7 +4,13 @@ import json
 import os
 
 class AuditLogger:
-    def __init__(self, log_path="storage/audit_logs/audit_ledger.json"):
+    def __init__(self, log_path=None):
+        if log_path is None:
+            log_path = (
+                "/tmp/dataos/audit_logs/audit_ledger.json"
+                if os.environ.get("VERCEL")
+                else "storage/audit_logs/audit_ledger.json"
+            )
         self.log_path = log_path
         os.makedirs(os.path.dirname(self.log_path), exist_ok=True)
         self.ledger = self._load_or_init_ledger()
