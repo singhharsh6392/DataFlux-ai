@@ -1,0 +1,156 @@
+{
+  "model_version": "v4.1-Autonomous",
+  "generation": 4.1,
+  "total_epochs_trained": 253,
+  "total_datasets_learned": 13,
+  "total_samples_digested": 4190,
+  "autonomy_readiness_score": 99.2,
+  "current_loss": 0.015,
+  "current_accuracy_pct": 99.03,
+  "loss_history": [
+    0.042,
+    0.037,
+    0.0326,
+    0.0287,
+    0.0253,
+    0.0223,
+    0.0196,
+    0.0172,
+    0.0151,
+    0.015
+  ],
+  "accuracy_history": [
+    95.8,
+    96.43,
+    96.97,
+    97.42,
+    97.81,
+    98.14,
+    98.42,
+    98.66,
+    98.86,
+    99.03
+  ],
+  "learned_dataset_catalog": [
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-08-20 10:15:00",
+      "accuracy": 96.2
+    },
+    {
+      "name": "indian_financial_gst",
+      "samples": 80,
+      "learned_at": "2026-08-21 14:22:10",
+      "accuracy": 95.1
+    },
+    {
+      "name": "customer_churn",
+      "samples": 120,
+      "learned_at": "2026-08-22 09:40:30",
+      "accuracy": 94.8
+    },
+    {
+      "name": "iot_sensor_stream",
+      "samples": 2490,
+      "learned_at": "2026-08-23 08:00:00",
+      "accuracy": 97.1
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:19:42",
+      "accuracy": 96.43,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:22:53",
+      "accuracy": 96.97,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:22:54",
+      "accuracy": 97.42,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:22:55",
+      "accuracy": 97.81,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:22:56",
+      "accuracy": 98.14,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 02:22:57",
+      "accuracy": 98.42,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 03:00:44",
+      "accuracy": 98.66,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 03:03:58",
+      "accuracy": 98.86,
+      "features_extracted": 19
+    },
+    {
+      "name": "ecommerce_sales",
+      "samples": 150,
+      "learned_at": "2026-12-24 03:06:35",
+      "accuracy": 99.03,
+      "features_extracted": 19
+    }
+  ],
+  "weights": {
+    "trend_slope": 1.489,
+    "volatility_decay": 0.88,
+    "churn_risk_bias": 0.42,
+    "anomaly_threshold_sigma": 2.85,
+    "domain_embeddings": {
+      "sales": [
+        0.88,
+        0.12,
+        0.45,
+        0.91
+      ],
+      "tax_gst": [
+        0.15,
+        0.94,
+        0.72,
+        0.33
+      ],
+      "churn": [
+        0.65,
+        0.22,
+        0.93,
+        0.81
+      ],
+      "iot_telemetry": [
+        0.1,
+        0.35,
+        0.28,
+        0.99
+      ]
+    }
+  },
+  "last_trained_timestamp": "2026-12-24 03:06:35"
+}
