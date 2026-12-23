@@ -50,12 +50,18 @@ app.add_middleware(
 )
 
 # Instantiate core singleton services
-ingestion_mgr = DatasetIngestionManager(catalog_dir="storage/datasets")
+serverless = bool(os.environ.get("VERCEL"))
+storage_root = "/tmp/dataos" if serverless else "storage"
+ingestion_mgr = DatasetIngestionManager(
+    catalog_dir=os.path.join(storage_root, "datasets")
+)
 lineage_mgr = DataLineageManager()
 memory_store = SelfLearningMemory()
 audit_logger = AuditLogger()
 billing_mgr = SubscriptionManager()
-trainer_engine = AutonomousModelTrainer()
+trainer_engine = AutonomousModelTrainer(
+    storage_dir=os.path.join(storage_root, "models")
+)
 
 # Pydantic Request Models
 class NLPQueryRequest(BaseModel):
